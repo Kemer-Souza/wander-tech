@@ -1,0 +1,111 @@
+/* Wander Tech: black foundation, cool gray surfaces and blue accents. */
+.logo-word { white-space: nowrap; }
+.logo-mark svg { width: 100%; height: 100%; display: block; padding: 2px; }
+.logo-mark svg path { fill: none; }
+.logo-mark[data-astro-cid-f7espo7c] {
+  color: var(--accent-soft);
+  background: linear-gradient(145deg, #18293f, #0b111b);
+  box-shadow: inset 0 0 0 1px #72adff38;
+}
+.wordmark[data-astro-cid-okcsjmol] { font-size: calc(min(var(--container), 100vw - 2 * var(--gutter)) / 5.6); white-space: nowrap; }
+.stat strong { letter-spacing: -.05em; }
+.col--contact a { overflow-wrap: anywhere; }
+.pill { font-size: 14px; }
+.chip-line { font-size: 14px; }
+.build-screen { contain: paint; }
+
+/* Primary actions carry the blue accent; secondary actions use cool gray. */
+.btn--primary[data-astro-cid-ekguhzzh] {
+  color: #fff;
+  background: var(--accent);
+  box-shadow: inset 0 1px #ffffff24, 0 8px 28px -12px #3b82f670;
+}
+.btn--ghost[data-astro-cid-ekguhzzh] {
+  background: #111720;
+  border-color: #8495ad40;
+}
+.pill { color: #b8c9df; border-color: #7c99bd40; background: #111a2680; }
+:focus-visible { outline-color: var(--accent-soft); }
+::selection { background: #3b82f6; color: #fff; }
+@media (hover: hover) and (pointer: fine) {
+  .btn--primary[data-astro-cid-ekguhzzh]:hover {
+    background: var(--accent-hover);
+    box-shadow: inset 0 1px #ffffff30, 0 10px 32px -12px #3b82f690;
+  }
+  .btn--ghost[data-astro-cid-ekguhzzh]:hover { background: #1a2330; border-color: #8495ad70; }
+  .nav-links[data-astro-cid-wpvy4v7s] a[data-astro-cid-wpvy4v7s]:hover { color: var(--accent-soft); }
+}
+
+/* Local vector artwork stays sharp at every screen size. */
+.hero .hero-art.hero-tech {
+  width: 100%;
+  min-height: 240px;
+  flex: 1 1 auto;
+  align-self: stretch;
+  margin: 0;
+  aspect-ratio: auto;
+  container: none;
+  background: radial-gradient(ellipse 32% 66% at 50% 64%, #246de010, transparent 80%);
+}
+.hero-tech-scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(#000 85%, transparent);
+  mask-image: linear-gradient(#000 85%, transparent);
+}
+.hero-tech-scene::before {
+  content: "";
+  position: absolute;
+  inset: 12% 10% 0;
+  background-image: linear-gradient(#7a9bc00b 1px, transparent 1px), linear-gradient(90deg, #7a9bc00b 1px, transparent 1px);
+  background-size: 48px 48px;
+  -webkit-mask-image: radial-gradient(ellipse, #000, transparent 68%);
+  mask-image: radial-gradient(ellipse, #000, transparent 68%);
+}
+.hero-tech-connections { position: absolute; left: 0; top: 50%; width: 100%; height: auto; translate: 0 -50%; opacity: .65; }
+.hero-tech-image { position: absolute; height: auto; }
+.hero-tech-core { z-index: 2; left: 50%; top: 50%; width: min(50%, 600px); max-height: 110%; object-fit: contain; translate: -50% -48%; }
+.hero-tech-code { left: 16%; top: 50%; width: min(25%, 300px); translate: -50% -44%; }
+.hero-tech-network { right: 14%; top: 50%; width: min(26%, 310px); translate: 50% -48%; }
+.hero-accent { color: var(--accent-soft); }
+
+/* Keep the service previews and process illustration in the same palette. */
+.card-media[data-astro-cid-l3qq52hs], .build-stage[data-astro-cid-ktjywnh3] {
+  background: #080b10;
+}
+.lp-chip[data-astro-cid-l3qq52hs], .lp-btn[data-astro-cid-l3qq52hs] { background: var(--accent); color: #fff; }
+.lp-btn[data-astro-cid-l3qq52hs] { box-shadow: 0 6px 16px -8px #3b82f680; }
+.lp-btn[data-astro-cid-l3qq52hs] b[data-astro-cid-l3qq52hs] { color: #fff; background: #12499c; }
+.chart-line[data-astro-cid-l3qq52hs] { stroke: var(--accent-soft) !important; }
+.donut[data-astro-cid-l3qq52hs] .donut-arc[data-astro-cid-l3qq52hs] { stroke: var(--accent-soft) !important; }
+.side-ico[data-astro-cid-l3qq52hs].is-on { color: var(--accent-soft); background: #3b82f61a; }
+.contato-veil[data-astro-cid-okcsjmol] { filter: grayscale(1); }
+
+@media (min-width: 901px) and (max-width: 1100px) {
+  .nav-links { gap: 20px; }
+  .nav-logo[data-astro-cid-wpvy4v7s] .logo-word { font-size: 20px; }
+}
+@media (max-width: 1100px) {
+  .hero-tech-code { left: 14%; width: 27%; }
+  .hero-tech-network { right: 12%; width: 28%; }
+  .hero-tech-core { width: 56%; }
+}
+@media (max-width: 720px) {
+  .stat strong { font-size: clamp(34px, 8vw, 48px); }
+  .pill { font-size: 12px; }
+  .col--contact a { font-size: 14px; }
+  .hero .hero-art.hero-tech { min-height: clamp(260px, 72vw, 390px); flex: 1 0 auto; }
+  .hero-tech-scene { max-width: 620px; top: auto; height: clamp(280px, 78vw, 400px); }
+  .hero-tech-core { width: 86%; max-width: 450px; top: 50%; }
+  .hero-tech-code { left: 6%; top: 38%; width: 36%; opacity: .72; }
+  .hero-tech-network { right: 4%; top: 40%; width: 39%; opacity: .8; }
+  .hero-tech-connections { left: -40%; width: 180%; max-width: none; }
+  .hero-tech-scene::before { inset: 10% 0 0; background-size: 32px 32px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pcard, .build-screen { animation: none !important; transform: none !important; }
+}

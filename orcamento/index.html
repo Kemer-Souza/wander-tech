@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solicitar um orçamento · Wander Tech</title>
+  <meta name="description" content="Conte sua ideia e solicite um orçamento de sistema, aplicativo ou solução digital sob medida com a Wander Tech.">
+  <meta name="theme-color" content="#050608">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/wander.css">
+  <link rel="stylesheet" href="/orcamento/quote.css">
+  <script type="module" src="/scripts/quote.js"></script>
+</head>
+<body class="quote-page">
+  <a class="skip" href="#conteudo">Pular para o formulário</a>
+  <header class="quote-header">
+    <div class="container quote-header-row">
+      <a class="quote-logo" href="/" aria-label="Wander Tech, início"><span class="logo" data-astro-cid-f7espo7c><span class="logo-mark" aria-hidden="true" data-astro-cid-f7espo7c><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M17 30 31 70 50 39 69 70 83 30" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="logo-word" data-astro-cid-f7espo7c>wander tech</span></span></a>
+      <a class="quote-back" href="/"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m11.5 5-5 5 5 5M7 10h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Voltar ao site</a>
+    </div>
+  </header>
+  <main id="conteudo" class="container quote-layout">
+    <div class="quote-intro">
+      <span class="pill">Solicite um orçamento</span>
+      <h1>Uma boa ideia. <br>Um sistema <br><span>feito para você.</span></h1>
+      <p class="quote-lead">Conte o que você precisa. Vamos entender o seu negócio e pensar na solução certa para o seu próximo passo.</p>
+      <ol class="quote-steps" aria-label="Como funciona">
+        <li><span class="quote-step-number" aria-hidden="true">01</span><div><h2>Você conta sua ideia</h2><p>Compartilhe o objetivo e as funções que imagina.</p></div></li>
+        <li><span class="quote-step-number" aria-hidden="true">02</span><div><h2>Alinhamos os detalhes</h2><p>Conversamos sobre escopo, prioridades e prazo.</p></div></li>
+        <li><span class="quote-step-number" aria-hidden="true">03</span><div><h2>Uma proposta para o seu projeto</h2><p>Você recebe um orçamento com os próximos passos.</p></div></li>
+      </ol>
+      <div class="quote-help"><span class="quote-help-mark" aria-hidden="true">↗</span><p><strong>A ideia ainda está no começo?</strong><br>Tudo bem. Conte o que souber e definimos o restante juntos.</p></div>
+    </div>
+    <div class="quote-panel">
+      <form id="quote-form" method="post" action="/orcamento/" aria-label="Solicitação de orçamento">
+        <div class="quote-panel-heading"><h2>Vamos conhecer seu projeto.</h2><p>Campos com <span aria-hidden="true">*</span><span class="visually-hidden">asterisco</span> são obrigatórios.</p></div>
+        <fieldset class="quote-section">
+          <legend><span aria-hidden="true">01</span>Seu contato</legend>
+          <div class="quote-fields">
+            <div class="quote-field"><label for="nome">Seu nome <span aria-hidden="true">*</span></label><input id="nome" name="nome" type="text" autocomplete="name" required minlength="2" maxlength="120" placeholder="Como podemos chamar você?"></div>
+            <div class="quote-field"><label for="whatsapp">WhatsApp <span aria-hidden="true">*</span></label><input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required maxlength="25" minlength="10" placeholder="(67) 99999-9999" aria-describedby="whatsapp-hint"><small id="whatsapp-hint">Inclua o DDD.</small></div>
+            <div class="quote-field"><label for="email">E-mail <span class="quote-optional">(opcional)</span></label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="voce@empresa.com.br"></div>
+            <div class="quote-field"><label for="empresa">Empresa <span class="quote-optional">(opcional)</span></label><input id="empresa" name="empresa" type="text" autocomplete="organization" maxlength="120" placeholder="Nome da sua empresa"></div>
+          </div>
+        </fieldset>
+        <fieldset class="quote-section">
+          <legend><span aria-hidden="true">02</span>Sobre o sistema</legend>
+          <div class="quote-fields">
+            <div class="quote-field quote-field-wide"><label for="tipo">Que tipo de solução você procura? <span aria-hidden="true">*</span></label><select id="tipo" name="tipo" required><option value="" disabled selected>Selecione uma opção</option><option value="sistema">Sistema web / plataforma</option><option value="gestao">Sistema de gestão interno</option><option value="app">Aplicativo para celular</option><option value="integracao">Automação / integração entre sistemas</option><option value="site">Site / loja virtual</option><option value="melhoria">Melhorias em um sistema existente</option><option value="orientacao">Ainda preciso de orientação</option></select></div>
+            <div class="quote-field quote-field-wide"><label for="descricao">O que o sistema precisa fazer? <span aria-hidden="true">*</span></label><textarea id="descricao" name="descricao" required minlength="20" maxlength="2000" rows="5" placeholder="Ex.: Preciso organizar os pedidos da minha empresa, controlar o estoque e gerar relatórios de vendas." aria-describedby="descricao-hint"></textarea><small id="descricao-hint">Conte seu objetivo e as funções principais. Se já usa alguma ferramenta, diga qual.</small></div>
+            <div class="quote-field"><label for="investimento">Investimento previsto <span class="quote-optional">(opcional)</span></label><select id="investimento" name="investimento"><option value="">Ainda não defini</option><option value="ate-5">Até R$ 5 mil</option><option value="5-10">De R$ 5 mil a R$ 10 mil</option><option value="10-25">De R$ 10 mil a R$ 25 mil</option><option value="25-50">De R$ 25 mil a R$ 50 mil</option><option value="acima-50">Acima de R$ 50 mil</option></select></div>
+            <div class="quote-field"><label for="prazo">Prazo desejado <span class="quote-optional">(opcional)</span></label><select id="prazo" name="prazo"><option value="">Sem prazo definido</option><option value="urgente">O quanto antes</option><option value="3-meses">Em até 3 meses</option><option value="6-meses">Em até 6 meses</option><option value="mais-6">Mais de 6 meses</option></select></div>
+          </div>
+        </fieldset>
+        <div class="quote-submit"><button class="btn btn--md btn--primary" type="submit" data-astro-cid-ekguhzzh disabled>Revisar solicitação <span aria-hidden="true">→</span></button><p>Você poderá conferir os dados antes de continuar no WhatsApp.</p></div>
+        <noscript><p class="quote-notice">Ative o JavaScript para preencher o formulário ou <a href="https://wa.me/5567993294329" target="_blank" rel="noopener noreferrer">solicite seu orçamento diretamente pelo WhatsApp</a>.</p></noscript>
+      </form>
+      <section id="quote-review" class="quote-review" aria-labelledby="review-title" hidden>
+        <span class="quote-review-label">Tudo pronto para conversar</span>
+        <h2 id="review-title" tabindex="-1">Confira sua solicitação.</h2>
+        <p class="quote-review-description">Revise os dados e continue para falar com a Wander Tech.</p>
+        <dl id="quote-summary" class="quote-summary"></dl>
+        <div class="quote-review-actions"><a id="quote-whatsapp" class="btn btn--md btn--primary" target="_blank" rel="noopener noreferrer" data-astro-cid-ekguhzzh>Continuar no WhatsApp <span aria-hidden="true">↗</span></a><button id="quote-edit" class="quote-edit" type="button">Editar informações</button></div>
+        <p class="quote-review-note">O WhatsApp abrirá com o resumo preenchido. Confirme o envio na conversa para solicitar seu orçamento.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="quote-footer container"><p>© 2026 Wander Tech</p><p>Design que conecta. Tecnologia que transforma.</p></footer>
+</body>
+</html>
