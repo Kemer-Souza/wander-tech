@@ -4,3 +4,10 @@ node_modules/
 !.env.example
 .DS_Store
 Thumbs.db
+
+# Next.js and TypeScript
+.next/
+out/
+coverage/
+*.tsbuildinfo
+next.log

@@ -1,49 +1,51 @@
 # Wander Tech
 
-Site institucional responsivo inspirado na referência solicitada: https://profitize.com.br/.
+Site institucional em Next.js (App Router), React e TypeScript, com animações em GSAP. A identidade visual, os efeitos de lupa e o fluxo de orçamento da versão estática foram preservados.
 
 ## Executar
 
-Requer Node.js 20 ou superior. Não há dependências para instalar.
+Requer Node.js 20.9 ou superior e npm.
 
 ```sh
+npm install
 npm run dev
 ```
 
-Abra http://localhost:3000. Para outra porta: defina a variável de ambiente PORT antes de iniciar.
+Abra http://localhost:3000. A página de orçamento está em /orcamento.
+
+## Verificar e publicar
+
+```sh
+npm run typecheck
+npm test
+npm run build
+npm start
+```
+
+O build usa webpack. A configuração usa trabalhadores em threads e a API do TypeScript para também permitir a compilação em ambientes que bloqueiam subprocessos. As páginas são pré-renderizadas pelo Next.js. Publique em uma hospedagem compatível com Next.js; o servidor estático anterior foi substituído.
 
 ## Estrutura
 
-- `index.html`: conteúdo e links da empresa.
-- `orcamento/index.html` e `orcamento/quote.css`: página responsiva para solicitar orçamento.
-- `scripts/quote.js`: validação dos dados e revisão antes de continuar no WhatsApp.
-- `styles.css`: estilos e comportamento responsivo da referência.
-- `wander.css`: ajustes da identidade Wander Tech.
-- `scripts/`: menu, projetos e interação da apresentação do processo.
-- `_astro/`: módulos de animação e efeitos visuais da referência.
-- `img/`, `fonts/` e `art/`: arquivos locais, sem dependência do servidor da referência.
-- `img/hero/tech-*.svg`: ilustrações vetoriais originais de processador, código e rede digital.
-- `server.mjs`: servidor estático de desenvolvimento, sem dependências.
+- src/app/: layout, metadados, página inicial, orçamento e estilos.
+- src/components/: navegação acessível, seções da página inicial, rodapé e formulário React.
+- src/lib/quote.ts: opções, normalização, validação, resumo e mensagem de orçamento.
+- src/lib/effects/: renderizadores WebGL e ASCII com inicialização e limpeza ao navegar.
+- public/: imagens, ilustrações SVG, fontes e arte ASCII locais.
+- tests/quote.test.mjs: regressões de validação e geração da solicitação.
 
-## Contato
+## Orçamentos e contato
+
+Os botões “Solicitar um orçamento” levam ao formulário. Nome, WhatsApp, tipo de solução e descrição são obrigatórios. E-mail, empresa, investimento e prazo são opcionais. O visitante revisa os dados, abre o WhatsApp com o resumo e confirma o envio na conversa. Os dados não são gravados no servidor nem enviados por e-mail.
 
 - WhatsApp: +55 (67) 99329-4329.
 - E-mail: tecnologiawnader@gmail.com (conforme informado).
-- Os botões “Solicitar um orçamento” abrem `/orcamento/`, com nome, WhatsApp, tipo de solução e descrição obrigatórios; e-mail, empresa, investimento e prazo são opcionais.
-- O visitante revisa os dados e abre o WhatsApp com o resumo preenchido; o envio é confirmado na conversa. O formulário não grava os dados no servidor nem envia e-mails.
-- O link de contato “WhatsApp” continua disponível para uma conversa direta.
 
-## Conteúdo e referência
+## Animações
 
-O layout de base, os efeitos, as fontes e parte das imagens foram obtidos da referência pública solicitada pelo usuário. A identidade atual mantém o tema black, com superfícies em cinza frio, destaques azuis e ilustrações tecnológicas originais na hero. A marca, o símbolo W, a apresentação do processo e os textos institucionais foram adaptados à Wander Tech. Os projetos Prado, Grau, Torra e Fermento estão identificados como referências demonstrativas, sem atribuição de autoria ou relação comercial à Wander Tech. Os mockups Wander Studio são ilustrativos do processo.
+GSAP e ScrollTrigger controlam entradas e sobreposição dos cards. Os efeitos são desfeitos ao trocar de página e respeitam prefers-reduced-motion. A lupa dos cards usa um shader WebGL existente; a lupa do rodapé amplia a arte ASCII. Ambos mostram WANDERTECH e liberam eventos, observadores e recursos ao desmontar. Não é necessário Three.js para esses efeitos.
 
-As tags de publicidade, analytics, verificações de propriedade, contatos, links sociais e dados estruturados da empresa de referência foram removidos. O projeto pode ser servido como arquivos estáticos em qualquer hospedagem compatível.
+## Histórico e referência visual
 
-## Verificação
+O commit fdba0feabbb34a48fd296b8905e6aa60999378e2 preserva a versão estática antes da migração, incluindo a página de orçamento.
 
-Verificação local concluída: sintaxe de 13 módulos JavaScript, estrutura e referências de 6 SVGs, 40 rotas de arquivos locais respondendo HTTP 200 e âncoras internas válidas. Os botões azuis têm contraste de 5,17:1 no estado padrão e 4,58:1 no hover com texto branco. A inspeção visual em navegador não pôde ser executada porque não há navegador conectado nesta sessão.
-
-
-### Solicitação de orçamento
-
-Validados: rotas `/orcamento` e `/orcamento/`, arquivos da página via HTTP 200, sintaxe dos módulos, cinco botões de acesso, rótulos dos campos, dados obrigatórios, revisão, mensagem para o WhatsApp e edição sem perda dos dados. O servidor continua respondendo 404 para arquivos ocultos e 405 para POST. A revisão visual permanece pendente por falta de navegador conectado.
+O layout de base, fontes e parte das imagens vieram da referência pública https://profitize.com.br/, solicitada na criação do site. Marca, símbolo W, textos e ilustrações tecnológicas foram adaptados à Wander Tech. Prado, Grau, Torra e Fermento continuam identificados como projetos demonstrativos da referência, sem atribuição de autoria ou relação comercial à Wander Tech. Os mockups Wander Studio são ilustrativos. Tags de publicidade, analytics, contatos e dados estruturados da referência foram removidos.
