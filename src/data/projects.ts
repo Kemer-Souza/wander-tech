@@ -31,6 +31,16 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    name: 'Click Go',
+    description: 'Delivery e compras locais em Ribas do Rio Pardo, MS.',
+    image: '/img/lp-clickgo',
+    mark: '/img/lp-clickgo-mark.webp',
+    imageAlt: 'Logo do Click Go, aplicativo de delivery e compras locais',
+    url: 'https://clickgoapp.vercel.app',
+    tags: ['Landing page', 'Delivery', 'Aplicativo'],
+    tone: '#3578f6',
+  },
+  {
     name: 'Prado',
     description: 'Financeiro de pequenas empresas, com o banco conectado.',
     image: '/img/lp-prado',
