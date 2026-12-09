@@ -27,6 +27,7 @@ O build usa webpack. A configuração usa trabalhadores em threads e a API do Ty
 ## Estrutura
 
 - src/app/: layout, metadados, página inicial, orçamento e estilos.
+- src/data/projects.ts: dados dos cards de projetos (nome, descrição, imagem, link, etiquetas). Para adicionar um trabalho real, edite esse arquivo.
 - src/components/: navegação acessível, seções da página inicial, rodapé e formulário React.
 - src/lib/quote.ts: opções, normalização, validação, resumo e mensagem de orçamento.
 - src/lib/effects/: renderizadores WebGL e ASCII com inicialização e limpeza ao navegar.
