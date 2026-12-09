@@ -2304,3 +2304,8 @@ html.js .rv.rv-zera,
     height: 44%;
   }
 }
+
+.chip-tags[data-ui-projects] {
+  font-size: 0.75rem;
+  opacity: 0.6;
+}
