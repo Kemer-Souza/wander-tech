@@ -35,7 +35,7 @@ export const projects: Project[] = [
     description: 'Delivery e compras locais em Ribas do Rio Pardo, MS.',
     image: '/img/lp-clickgo',
     mark: '/img/lp-clickgo-mark.webp',
-    imageAlt: 'Logo do Click Go, aplicativo de delivery e compras locais',
+    imageAlt: 'Página inicial do Click Go, aplicativo de delivery e compras locais',
     url: 'https://clickgoapp.vercel.app',
     tags: ['Landing page', 'Delivery', 'Aplicativo'],
     tone: '#3578f6',
